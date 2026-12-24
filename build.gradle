@@ -13,7 +13,7 @@ gatling {
         // Enterprise Self-Hosted configuration reference: https://gatling.io/docs/gatling/reference/current/extensions/gradle_plugin/#working-with-gatling-enterprise-self-hosted
     }
 
-    simulations = { include '**/SlimStampenSimulation.java', '**/HealthAPISimulation.java' }
+    simulations = { include '**/SlimStampenSimulation.java', '**/ClassStartSimulation.java','**/HealthAPISimulation.java' }
 }
 
 repositories {
